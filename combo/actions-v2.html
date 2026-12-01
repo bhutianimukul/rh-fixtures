@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><title>COMBO actions v2</title></head><body>
+<section class="case" id="case-gx10"><h2>Case gx10</h2>
+
+<main><div id="src" class="d2" draggable="true" style="width:80px;height:30px;background:#cde">Drag gx10</div><div id="dst" class="z2" style="width:120px;height:50px;background:#eee;margin:10px 0">Drop gx10</div><input id="k" class="kk2" placeholder="Key in gx10" type="text"><button id="ok" class="o2" title="OK now gx10">OK gx10</button></main>
+<script>const s=document.getElementById("src"),d=document.getElementById("dst");s&&s.addEventListener("dragstart",e=>e.dataTransfer.setData("t","x"));d&&d.addEventListener("dragover",e=>e.preventDefault());d&&d.addEventListener("drop",e=>{e.preventDefault();d.textContent="Dropped";});</script>
+
+</section>
+
+<section class="case" id="case-gx8"><h2>Case gx8</h2>
+
+<main><p id="msg" class="m2" title="Status line gx8">Order placed gx8</p><button id="save" class="btn2" title="Save now gx8">Save gx8</button></main>
+
+
+</section>
+
+<section class="case" id="case-gx9"><h2>Case gx9</h2>
+
+<main><textarea id="t" class="ta2" placeholder="Your notes gx9"></textarea><div id="ce" class="ce2" contenteditable="true" title="Rich editor gx9">Hi gx9</div></main>
+
+
+</section>
+
+<section class="case" id="case-gx4"><h2>Case gx4</h2>
+
+<form><input id="q" class="in2" placeholder="Find gx4" type="text"></form><form id="f2"><div class="wrap"><input id="r" class="rr" type="text" placeholder="Name gx4"></div></form>
+
+
+</section>
+
+<section class="case" id="case-se9"><h2>Case se9</h2>
+
+<main>
+<section><div class="wrap"><input id="t1" class="in" title="Name se9"></div></section>
+<section><div class="wrap"><button id="d1" class="b" type="button">Dbl se9</button></div></section>
+<section><div class="wrap"><input type="file" id="u1" class="up"></div></section>
+</main>
+<p id="res"></p><script>let st={click:0,dbl:0,up:0};const show=()=>{document.getElementById("res").textContent=JSON.stringify(st);};
+document.addEventListener("click",e=>{if(e.target.id==="d1")st.click++;show();},true);
+document.addEventListener("dblclick",e=>{if(e.target.id==="d1"){st.dbl++;show();}},true);
+document.addEventListener("change",e=>{if(e.target.id==="u1"){st.up++;st.files=e.target.files.length;show();}},true);</script>
+
+</section>
+<p id="out"></p><script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
+</body></html>

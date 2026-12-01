@@ -2,7 +2,7 @@
 # Flip hosted fixtures between their recording (v1) and replay (v2/v3) DOM, push, wait for GitHub Pages.
 #
 #   ./flip.sh v1|v2|v3 [case ...]
-#     case   = heal case name (f2, n5, gx8 ...): copies <case>-vN.html over <case>.html
+#     case   = heal case name (f2, n5, gx8, many, or combo page tb/guards/actions): copies <case>-vN.html over <case>.html
 #              no case given = every heal case that has a -vN file (robust pages are not touched)
 #     rp     = all robust pages: v2 copies rp-replays/* over rp/*, v1 copies rp-recordings/* back
 #     TC-NN  = one robust page, same rule as rp
@@ -26,14 +26,15 @@ flip_rp() { # $1 = TC-NN
   echo "rp/$1 <- $src/$1"
 }
 
-flip_case() { # $1 = case name
+flip_case() { # $1 = case name (f2, or a combo page: tb / combo/tb)
   local c="${1%.html}"
+  [ ! -f "$c-v1.html" ] && [ -f "combo/$c-v1.html" ] && c="combo/$c"
   if [ -f "$c-$ver.html" ]; then cp "$c-$ver.html" "$c.html"; echo "$c.html <- $c-$ver.html"
   else echo "skip $c: no $c-$ver.html" >&2; fi
 }
 
 if [ $# -eq 0 ]; then
-  for f in *-v1.html; do flip_case "${f%-v1.html}"; done
+  for f in *-v1.html combo/*-v1.html; do flip_case "${f%-v1.html}"; done
 else
   for a in "$@"; do
     case "$a" in
@@ -63,4 +64,7 @@ while :; do
   if [ $el -ge $TIMEOUT ]; then echo "timeout after ${el}s (last: $status $commit)" >&2; exit 1; fi
   sleep 5
 done
-echo "Note: the Pages CDN can serve the old page for up to ~10 min on the bare URL; add ?t=<anything> to bypass it."
+echo "Pages served the new page right after the build in tests; if a page looks stale, add ?t=<anything> to the URL."
+if git diff --name-only HEAD~1 HEAD | grep -q '^xo/'; then
+  echo "WARNING: xo/ (cross-origin frames on raw.githack.com) changed: githack took ~6 min to serve a change in tests."
+fi
