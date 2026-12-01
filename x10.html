@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><title>X10</title></head><body>
-<main><x-c id="card" class="card"></x-c></main>
+<main><div class="wrap"><x-c id="card" class="card card-new" title="Card"></x-c></div></main>
 <p id="out"></p>
 <script>customElements.define('x-c',class extends HTMLElement{constructor(){super();const r=this.attachShadow({mode:'closed'});r.innerHTML='<button id="go" class="b">Go</button>';}});</script>
 <script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>

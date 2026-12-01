@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><title>F7 v1</title></head><body>
-<div class="row"><button class="cta" name="buy" aria-label="Buy" data-sku="A1" type="button">Buy now</button></div>
+<div class="row"><span><button class="cta" name="buy" aria-label="Buy" data-sku="A2" type="button">Purchase</button></span></div><button class="cta" name="buy" aria-label="Buy" type="button">Purchase</button><button class="cta" name="buy" aria-label="Buy" type="button">Purchase</button>
 <p id="out"></p>
 <script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
 </body></html>

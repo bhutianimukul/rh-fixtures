@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><title>F3 v1</title></head><body>
-<main><button id="save" class="btn">Save</button></main>
+<main><div class="wrap"><section><button id="save" class="btn">Save</button></section></div></main>
 <p id="out"></p>
 <script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
 </body></html>

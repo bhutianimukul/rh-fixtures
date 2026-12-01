@@ -1,13 +1,13 @@
 <!doctype html><html><head><meta charset="utf-8"><title>SE8</title><style>img{width:40px;height:40px;display:block} div[contenteditable]{border:1px solid #999;min-height:24px;width:200px}</style></head><body>
 <main>
-<section class="s1"><img id="i1" class="pic" src="img/a.png" alt="A"></section>
-<section class="s2"><img id="i2" class="pic" src="img/b.png" alt="B"></section>
-<section class="s3"><img id="i3" class="pic" src="img/d.png" alt="D"></section>
-<section class="s4"><div id="ce" contenteditable="true" placeholder="Write here" class="ed"></div></section>
-<section class="s5"><div id="ce2" contenteditable="true" placeholder="Notes" class="ed"></div></section>
-<section class="s6"><input id="q" name="q" class="in" placeholder="Search"></section>
-<section class="s7"><a id="lnk" class="lk" href="docs/page.html">Docs one</a></section>
-<section class="s8"><a id="lnk2" class="lk" href="docs/page.html?x=1">Docs two</a></section>
+<section class="s1"><div class="wrap"><img id="i1" class="pic" src="img/a.png" alt="A"></div></section>
+<section class="s2"><img id="i2" class="pic" src="img/c.png" alt="B"></section>
+<section class="s3"><img id="i3" class="pic pic-new" src="img/d.png" alt="D"></section>
+<section class="s4"><div class="wrap"><div id="ce" contenteditable="true" placeholder="Write here" class="ed"></div></div></section>
+<section class="s5"><div id="ce2" contenteditable="true" placeholder="Notes" class="ed ed-new"></div></section>
+<section class="s6"><input id="q" name="q" class="in" placeholder="Find"></section>
+<section class="s7"><div class="wrap"><a id="lnk" class="lk" href="docs/page.html">Docs one</a></div></section>
+<section class="s8"><a id="lnk2" class="lk lk-new" href="docs/page.html?x=1">Docs two</a></section>
 </main>
 <p id="out"></p><script>let n=0;document.addEventListener("click",e=>{e.preventDefault();n++;document.getElementById("out").textContent="clicks "+n+" "+(e.target.id||e.target.tagName);},true);</script>
 </body></html>

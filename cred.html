@@ -1,16 +1,16 @@
 <!doctype html><html><head><meta charset="utf-8"><title>CRED</title></head><body>
 <main>
-<section><a id="c1" class="lk" href="https://bucket.s3.amazonaws.com/f.pdf">Link c1</a></section>
-<section><a id="c2" class="lk" href="https://storage.googleapis.com/b/o.txt">Link c2</a></section>
-<section><a id="c3" class="lk" href="https://acct.blob.core.windows.net/c/f.txt">Link c3</a></section>
-<section><a id="c4" class="lk" href="https://example.com/redirect">Link c4</a></section>
-<section><a id="c5" class="lk" data-api-key="none" href="#">Link c5</a></section>
-<section><a id="c6" class="lk" x-api-key="none" href="#">Link c6</a></section>
-<section><a id="c7" class="lk" data-auth="none" href="#">Link c7</a></section>
-<section><a id="c8" class="lk" data-auth="none" href="#">Link c8</a></section>
-<section><a id="c9" class="lk" data-auth="none" href="#">Link c9</a></section>
-<section><a id="c10" class="lk" data-token="none" href="#">Link c10</a></section>
-<section><a id="c11" class="lk" href="list.html?page=1">Link c11</a></section>
+<section><a id="c1" class="lk lk2" href="https://bucket.s3.amazonaws.com/f.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAEXAMPLE%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T000000Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=0123456789abcdef0123456789abcdef">Link c1</a></section>
+<section><a id="c2" class="lk lk2" href="https://storage.googleapis.com/b/o.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=svc%40proj.iam.gserviceaccount.com%2F20261201&X-Goog-Signature=0a1b2c3d4e5f">Link c2</a></section>
+<section><a id="c3" class="lk lk2" href="https://acct.blob.core.windows.net/c/f.txt?sv=2022-11-02&se=2026-12-02&sr=b&sp=r&sig=AbCdEf%2Bghi%3D">Link c3</a></section>
+<section><a id="c4" class="lk lk2" href="https://example.com/redirect?next=https%3A%2F%2Fb.s3.amazonaws.com%2Ff%3FX-Amz-Signature%3Ddeadbeef0123">Link c4</a></section>
+<section><a id="c5" class="lk lk2" data-api-key="k_live_1234567890abcdef" href="#">Link c5</a></section>
+<section><a id="c6" class="lk lk2" x-api-key="abc123xyz" href="#">Link c6</a></section>
+<section><a id="c7" class="lk lk2" data-auth="Bearer 12345abcde" href="#">Link c7</a></section>
+<section><a id="c8" class="lk lk2" data-auth="Bearer abcdefghijklmnopqrstuvwxyz" href="#">Link c8</a></section>
+<section><a id="c9" class="lk lk2" data-auth="Basic YTpi" href="#">Link c9</a></section>
+<section><a id="c10" class="lk lk2" data-token="eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0.abc123def456ghi" href="#">Link c10</a></section>
+<section><a id="c11" class="lk lk2" href="list.html?page=2">Link c11</a></section>
 </main>
 <p id="out"></p><script>let n=0;document.addEventListener("click",e=>{e.preventDefault();n++;document.getElementById("out").textContent="clicks "+n+" "+(e.target.id||e.target.tagName);},true);</script>
 </body></html>

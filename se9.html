@@ -1,8 +1,8 @@
 <!doctype html><html><head><meta charset="utf-8"><title>SE9</title></head><body>
 <main>
-<section><input id="t1" class="in" title="Name"></section>
-<section><button id="d1" class="b" type="button">Dbl</button></section>
-<section><input type="file" id="u1" class="up"></section>
+<section><div class="wrap"><input id="t1" class="in" title="Name"></div></section>
+<section><div class="wrap"><button id="d1" class="b" type="button">Dbl</button></div></section>
+<section><div class="wrap"><input type="file" id="u1" class="up"></div></section>
 </main>
 <p id="res"></p><script>let st={click:0,dbl:0,up:0};const show=()=>{document.getElementById("res").textContent=JSON.stringify(st);};
 document.addEventListener("click",e=>{if(e.target.id==="d1")st.click++;show();},true);

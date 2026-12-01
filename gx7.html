@@ -1,4 +1,4 @@
 <!doctype html><html><head><meta charset="utf-8"><title>GX7</title></head><body>
-<section class="card" id="plan-a"><h3>Plan A</h3><button class="add" type="button">Add</button></section><section class="card" id="plan-b"><h3>Plan B</h3><button class="add" type="button">Add</button></section>
+<section class="card" id="plan-a"><h3>Plan A</h3><div><button class="add-v2" type="button">Add</button></div></section><section class="card" id="plan-b"><h3>Plan B</h3><div><button class="add-v2" type="button">Add</button><button class="add-v2" type="button" style="display:none">Add</button></div></section>
 <p id="out"></p><script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
 </body></html>

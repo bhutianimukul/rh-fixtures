@@ -1,4 +1,4 @@
 <!doctype html><html><head><meta charset="utf-8"><title>GX13</title></head><body>
-<main><button id="lp" class="c0" title="Loop">Tap</button></main><script>document.getElementById("lp").addEventListener("click",e=>{e.preventDefault();document.getElementById("out").textContent="tap";});</script>
+<main><button id="lp" class="c1" title="Loop 1">Tap</button></main><script>let n=1;const b=document.getElementById("lp");b.addEventListener("click",e=>{e.preventDefault();n++;b.className="c"+n;b.title="Loop "+n;document.getElementById("out").textContent="tap "+n;});</script>
 <p id="out"></p>
 </body></html>
