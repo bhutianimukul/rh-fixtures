@@ -47,7 +47,7 @@
 <body>
   <!-- Shadow DOM -->
   <div id="login-host"></div>
-
+<!-- input email changed -->
   <script>
     // Create a shadow root
     const shadowRoot = document.getElementById('login-host').attachShadow({ mode: 'open' });
@@ -57,7 +57,7 @@
     template.innerHTML = `
       <div id="login-container">
         <form id="login-form">
-          <input type="email" name="email" placeholder="Email" required>
+          <input type="email2" name="email" placeholder="Emails" required> 
           <input type="password" name="password" placeholder="Password" required>
           <button type="submit">Submit</button>
         </form>

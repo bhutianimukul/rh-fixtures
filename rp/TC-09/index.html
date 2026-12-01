@@ -2,7 +2,7 @@
 
 Start from the beginning(step 1) for the CRP element
 
-Find the CRP element using the complete Replay Algorithm -->
+Find the CRP element using the complete Replay Algorithm (this should pass with correct crp element)-->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -50,6 +50,7 @@ Find the CRP element using the complete Replay Algorithm -->
                     <option value="option2">Option 2</option>
                     <option value="option3">Option 3</option>
                 </select>
+                <a href="https://example.com" aria-label="Visit Example" title="Go to Example.com">Visit Example.com</a> <!-- incorrect-->
             </div>
         </div>
     </div>
@@ -58,7 +59,14 @@ Find the CRP element using the complete Replay Algorithm -->
     <div class="wrapper">
         <div>
             <div class="crp" data-test="crp-submitButton">
+              <a href="https://example.com" aria-label="Visit Example"></a>
                 <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button>
+                <select name="options" aria-label="Choose an option" title="Select an option">
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="option1">Option 1</option>
+                  <option value="option2">Option 2</option><!-- incorrect-->
+                  <option value="option3">Option 3</option>
+              </select>
             </div>
         </div>
     </div>
@@ -68,6 +76,7 @@ Find the CRP element using the complete Replay Algorithm -->
         <div class="nested">
             <div class="crp">
                 <div>
+                  <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button><!-- incorrect-->
                     <a href="https://example.com" aria-label="Visit Example" title="Go to Example.com">Visit Example.com</a>
                 </div>
             </div>

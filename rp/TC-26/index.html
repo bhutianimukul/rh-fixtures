@@ -1,4 +1,6 @@
-<!-- Verify if element does not have any attributes then full CSS path or XPath should match if there is inner text, it has to match  -->
+<!-- Verify if element does not have any attributes then full CSS path or XPath should match if there is inner text, 
+  it has to match 
+It should fail because we will change xpath /css path -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,16 +9,23 @@
   <title>Document</title>
 </head>
 <body>
-  <input>
-  <br>
-  <button>Submit</button>
-  <br>
-  <a>Hello</a>
-  <br>
+  <div>
   <select>
     <option>1</option> 
     <option>2</option> 
     <option>3</option> 
   </select>
+</div>
+  <br>
+  <div>
+  <button>Submit_123</button> <!-- Changed -->
+</div>
+  <br>
+  <div>
+  <input>
+</div>
+  <br>
+ 
+  <a>Hello</a>
 </body>
 </html>

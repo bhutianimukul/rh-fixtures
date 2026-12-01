@@ -1,6 +1,5 @@
 <!--  Find all elements of target element type(tag). 
-If you find only one element with Test Identity Attribute or Identity attribute matching, return the element 
-TC should pass -->
+If you find only one element with Test Identity Attribute or Identity attribute matching, return the element -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,10 +28,16 @@ TC should pass -->
         <option value="option2">Option 2</option>
         <option value="option3">Option 3</option>
     </select>
-
+    <select  name="options" aria-label="Choose an option" title="Select an option">
+      <option value="" disabled selected>Select an option</option>
+      <option value="option1">Option 1</option>
+      <option value="option2">Option 2</option>
+      <option value="option3">Option 3</option>
+  </select>
     <!-- Input Box -->
     <label for="inputBox">Your Name:</label>
     <input type="text" id="inputBox" name="name" placeholder="Enter your name" aria-label="Your Name" title="Enter your full name">
+    <input type="text"  name="name" placeholder="Enter your name" aria-label="Your Name" title="Enter your full name">
 
     <!-- Radio Buttons -->
    
@@ -45,6 +50,7 @@ TC should pass -->
         <label for="other">Other</label>
 
     <!-- Button -->
+    <button type="submit" aria-label="Submit Form" title="Submit your information" >Submit</button>
     <button type="submit" aria-label="Submit Form" title="Submit your information" id="submitbtn">Submit</button>
 
 </body>

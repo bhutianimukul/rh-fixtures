@@ -22,8 +22,8 @@ Here we will change the text attributes during replay and it should fail -->
     
     <!-- Select Box -->
     <label for="selectBox">Choose an option:</label>
-    <select id="selectBox" name="options" aria-label="Choose an option" title="Select an option">
-        <option value="" disabled selected>Select an option</option>
+    <select id="selectBox" name="options" aria-label="Choose an option" title="Select options"> <!-- Changed -->
+        <option value="" disabled selected>Select an option</option> 
         <option value="option1">Option 1</option>
         <option value="option2">Option 2</option>
         <option value="option3">Option 3</option>
@@ -31,7 +31,8 @@ Here we will change the text attributes during replay and it should fail -->
 
     <!-- Input Box -->
     <label for="inputBox">Your Name:</label>
-    <input type="text" id="inputBox" name="name" placeholder="Enter your name" aria-label="Your Name" title="Enter your full name" label="name">
+    
+    <input type="tel" id="inputBox1" name="name" placeholder="Enter name" aria-label="Your Name" title="Enter yours full name" label="noname"><!-- Changed -->
 
     <!-- Radio Buttons -->
    
@@ -44,7 +45,7 @@ Here we will change the text attributes during replay and it should fail -->
         <label for="other">Other</label>
 
     <!-- Button -->
-    <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button>
+    <button type="submit" aria-label="Submit Form" title="Submit information">Submit</button>
 
 </body>
 </html>

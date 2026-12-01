@@ -1,13 +1,13 @@
-<!-- TC-37: Dynamic tag name change — multiple widget clicks (RECORDING)
-     Custom element tag: custom-component-jbrxo
-     Replay version uses: custom-component-kmt2p
+<!-- TC-37: Dynamic tag name change — multiple widget clicks (REPLAY)
+     Custom element tag: custom-component-kmt2p (changed from jbrxo)
+     Recording version uses: custom-component-jbrxo
      Tests LCNC-14634: Dynamic Tag Name Resilience in Robust Algorithm -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TC-37 Dynamic Tag Multi Click (Recording)</title>
+    <title>TC-37 Dynamic Tag Multi Click (Replay)</title>
     <style>
         body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
         widget-element { display: block; background: #fff; border: 2px solid #e2e8f0; border-radius: 8px; margin-bottom: 16px; padding: 16px; }
@@ -17,8 +17,8 @@
     </style>
 </head>
 <body>
-    <h1>TC-37: Dynamic Tag — Multi Click (Recording)</h1>
-    <p>Hash: <code>jbrxo</code></p>
+    <h1>TC-37: Dynamic Tag — Multi Click (Replay)</h1>
+    <p>Hash: <code>kmt2p</code></p>
 
     <app-root>
       <app-record>
@@ -26,10 +26,10 @@
           <record-section>
             <widget-layout>
               <widget-element id="widget-correlation-status">
-                <custom-component-jbrxo data-component-type="custom-component" data-widget-id="widget-correlation-status">
+                <custom-component-kmt2p data-component-type="custom-component" data-widget-id="widget-correlation-status">
                   <div class="component-label">CORRELATION STATUS</div>
                   <div class="widget-content">Complete | In Progress | Failed</div>
-                </custom-component-jbrxo>
+                </custom-component-kmt2p>
               </widget-element>
             </widget-layout>
           </record-section>
@@ -37,10 +37,10 @@
           <record-section>
             <widget-layout>
               <widget-element id="widget-task-overview">
-                <custom-component-jbrxo data-component-type="custom-component" data-widget-id="widget-task-overview">
+                <custom-component-kmt2p data-component-type="custom-component" data-widget-id="widget-task-overview">
                   <div class="component-label">TASK OVERVIEW</div>
                   <div class="widget-content">5 tasks remaining</div>
-                </custom-component-jbrxo>
+                </custom-component-kmt2p>
               </widget-element>
             </widget-layout>
           </record-section>
@@ -48,10 +48,10 @@
           <record-section>
             <widget-layout>
               <widget-element id="widget-activity-feed">
-                <custom-component-jbrxo data-component-type="custom-component" data-widget-id="widget-activity-feed">
+                <custom-component-kmt2p data-component-type="custom-component" data-widget-id="widget-activity-feed">
                   <div class="component-label">ACTIVITY FEED</div>
                   <div class="widget-content">User A logged in | User B updated task</div>
-                </custom-component-jbrxo>
+                </custom-component-kmt2p>
               </widget-element>
             </widget-layout>
           </record-section>
@@ -60,7 +60,7 @@
     </app-root>
 
     <script>
-        customElements.define('custom-component-jbrxo', class extends HTMLElement {});
+        customElements.define('custom-component-kmt2p', class extends HTMLElement {});
     </script>
 </body>
 </html>

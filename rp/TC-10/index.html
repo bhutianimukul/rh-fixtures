@@ -3,7 +3,7 @@ Taking CRP element as the root & scope, instead of body,
 
 find the target element starting from step 1
 
-Note: use the relative xpath in place of full xpath wherever full path is applicable -->
+Note: use the relative xpath in place of full xpath wherever full path is applicable (this should pass with correct crp element)-->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -35,7 +35,11 @@ Note: use the relative xpath in place of full xpath wherever full path is applic
         <div>
             <div>
                 <label for="inputBox" aria-label="Your Name">Your Name:</label>
-                <input type="text" aria-label="Your Name" class="inputbox">
+                <input type="text" aria-label="Your Name" class="inputboxes"> <!-- correct -->
+                <input type="tel" aria-label="Your Name" class="input_box">
+                <input type="text"  aria-label="Yourd">
+                <input type="tel" aria-label="Your Name">
+
             </div>
         </div>
     </div>
@@ -51,6 +55,7 @@ Note: use the relative xpath in place of full xpath wherever full path is applic
                     <option value="option2">Option 2</option>
                     <option value="option3">Option 3</option>
                 </select>
+                <a href="https://example.com" aria-label="Visit Example" title="Go to Example.com">Visit Example.com</a> <!-- incorrect-->
             </div>
         </div>
     </div>
@@ -59,7 +64,16 @@ Note: use the relative xpath in place of full xpath wherever full path is applic
     <div class="wrapper">
         <div>
             <div class="crp" data-test="crp-submitButton">
-                <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button>
+              <a href="https://example.com" aria-label="Visit Example"></a>
+                <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button><!-- correct -->
+                <button type="fill-form" aria-label="Submisson Form">Submit</button>
+                <button type="submiss" aria-label="Submit your Form" title="Submit your information">Submit the form</button>
+                <select name="options" aria-label="Choose an option" title="Select an option">
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="option1">Option 1</option>
+                  <option value="option2">Option 2</option><!-- incorrect-->
+                  <option value="option3">Option 3</option>
+              </select>
             </div>
         </div>
     </div>
@@ -69,7 +83,10 @@ Note: use the relative xpath in place of full xpath wherever full path is applic
         <div class="nested">
             <div class="crp">
                 <div>
-                    <a href="https://example.com" aria-label="Visit Example" title="Go to Example.com">Visit Example.com</a>
+                  <button type="submit" aria-label="Submit Form" title="Submit your information">Submit</button><!-- incorrect-->
+                    <a href="https://example.com" aria-label="Visit Example" title="Go to Example.com">Visit Example.com</a><!-- correct-->
+                    <a href="https://browserstack.com" >Visit Example.com</a>
+                    <a href="https://bstackdemo.com" aria-label="VisitSample" title="Go to Example.com">Visit Sample.com</a>
                 </div>
             </div>
         </div>

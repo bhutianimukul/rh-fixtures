@@ -1,5 +1,3 @@
-<!-- If the target element is shadow dom, Test identity or identity attribute matching is not required, 
-only check if there is only one element of the target type. this should pass -->
 <!DOCTYPE html>
 <html>
 <head>
@@ -72,7 +70,7 @@ only check if there is only one element of the target type. this should pass -->
 
                 // Create a form inside the first nested shadow root
                 const form1 = document.createElement('form');
-                form1.innerHTML = '<input type="text" id="button" placeholder="input1"><button type="submit" id="submit">Submit</button>';
+                form1.innerHTML = '<input type="text" placeholder="input1"><button type="submit">Submit</button>';
 
                 // Append the form to the first nested shadow root
                 nested1Shadow.appendChild(form1);
