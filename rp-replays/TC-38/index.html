@@ -1,0 +1,51 @@
+<!-- TC-38: Static elements alongside custom element ancestors — no fallback needed (REPLAY)
+     No dynamic tag names — all elements are stable across recording and replay.
+     This is a negative control for TC-36/TC-37: proves standard elements
+     still resolve correctly when the dynamic tag fallback feature is enabled.
+     Tests LCNC-14634: Dynamic Tag Name Resilience in Robust Algorithm -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TC-38 Static Elements Control (Replay)</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .card { background: #fff; border: 2px solid #e2e8f0; border-radius: 8px; margin-bottom: 16px; padding: 16px; }
+        .card-label { font-size: 12px; font-weight: 600; color: #64748b; text-transform: uppercase; }
+        .card-content { font-size: 14px; color: #1e293b; margin-top: 4px; }
+        .footer { margin-top: 32px; padding: 16px; text-align: center; color: #94a3b8; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <h1>TC-38: Static Elements — No Dynamic Tags (Replay)</h1>
+
+    <app-root>
+      <app-record>
+        <div>
+          <div class="card" id="status-card">
+            <div class="card-label">STATUS</div>
+            <div class="card-content">All systems operational</div>
+          </div>
+
+          <div class="card" id="metrics-card">
+            <div class="card-label">METRICS</div>
+            <div class="card-content">99.9% uptime</div>
+          </div>
+
+          <button type="button" id="action-btn" aria-label="Refresh Status">Refresh</button>
+        </div>
+      </app-record>
+    </app-root>
+
+    <div class="footer">
+      <span>Static Footer Text</span>
+    </div>
+
+    <script>
+        // Register stable custom element ancestors (no hash suffixes)
+        customElements.define('app-root', class extends HTMLElement {});
+        customElements.define('app-record', class extends HTMLElement {});
+    </script>
+</body>
+</html>

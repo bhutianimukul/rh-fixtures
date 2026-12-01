@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><title>GX4</title></head><body>
+<form><input id="q" class="in2" placeholder="Find" type="text"></form><form id="f2"><div class="wrap"><input id="r" class="rr" type="text" placeholder="Name"></div></form>
+<p id="out"></p><script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);document.addEventListener("dblclick",e=>{document.getElementById("out").textContent="dbl";},true);document.addEventListener("contextmenu",e=>{e.preventDefault();document.getElementById("out").textContent="ctx";},true);</script>
+</body></html>

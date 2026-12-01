@@ -1,0 +1,44 @@
+<!-- TC-36: Dynamic tag name change — single widget click (RECORDING)
+     Custom element tag: custom-component-jbrxo
+     Replay version uses: custom-component-kmt2p
+     Tests LCNC-14634: Dynamic Tag Name Resilience in Robust Algorithm -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TC-36 Dynamic Tag Single Click (Recording)</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        widget-element { display: block; background: #fff; border: 2px solid #e2e8f0; border-radius: 8px; margin-bottom: 16px; padding: 16px; }
+        app-root, app-record, record-section, widget-layout, widget-element { display: block; }
+        .component-label { font-size: 12px; font-weight: 600; color: #64748b; text-transform: uppercase; pointer-events: none; }
+        .widget-content { font-size: 14px; color: #1e293b; margin-top: 4px; pointer-events: none; }
+    </style>
+</head>
+<body>
+    <h1>TC-36: Dynamic Tag — Single Click (Recording)</h1>
+    <p>Hash: <code>jbrxo</code></p>
+
+    <app-root>
+      <app-record>
+        <div>
+          <record-section>
+            <widget-layout>
+              <widget-element id="widget-correlation-status">
+                <custom-component-jbrxo data-component-type="custom-component" data-widget-id="widget-correlation-status">
+                  <div class="component-label">CORRELATION STATUS</div>
+                  <div class="widget-content">Complete | In Progress | Failed</div>
+                </custom-component-jbrxo>
+              </widget-element>
+            </widget-layout>
+          </record-section>
+        </div>
+      </app-record>
+    </app-root>
+
+    <script>
+        customElements.define('custom-component-jbrxo', class extends HTMLElement {});
+    </script>
+</body>
+</html>

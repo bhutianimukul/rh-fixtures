@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><title>A15</title></head><body>
+<main><button id="dl" class="b" title="Download"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20"></rect></svg></button></main>
+<p id="out"></p>
+<script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
+</body></html>

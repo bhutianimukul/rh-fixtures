@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><title>W1</title></head><body>
+<main><button id="save" class="btn" title="Save">Save</button><button id="later" class="lt">Later</button></main>
+<p id="out"></p><script>document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t){e.preventDefault();document.getElementById("out").textContent="clicked "+(t.textContent||"").trim();}},true);</script>
+</body></html>
